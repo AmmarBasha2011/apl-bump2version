@@ -1,0 +1,20 @@
+{
+  "name": "bump2version",
+  "package": "bump2version",
+  "version": "1.0.0",
+  "title": "مكتبة bump2version — مكتبة bumpversion للغة APL للغة APL",
+  "description": "مكتبة bumpversion للغة APL. كلمات عربية للغة APL تلف حزمة bumpversion.",
+  "entry": "bump2version_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bump2version"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bump2version"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bump2version"
+}
